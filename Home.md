@@ -1,1 +1,2 @@
-Welcome to the CockPY wiki!
+
+Here will be some useful info
